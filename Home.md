@@ -10,9 +10,9 @@ sbaabssjabf
 sakbf
 
 
-## Expresiones lingüísnnnn
-
-bshdbajkfbasfbasfn
+## Expresiones lingüísticas metafóricas
+A diferencia de las metáforas conceptuales, las expresiones lingüísticas metafóricas no tienen un patrón estructural determinado o fijo, sino que hacen parte de múltiples construcciones que utilizamos en el habla común. Así, resulta verdaderamente complejo intentar diferenciar o rastrear elaboraciones metafóricas en el lenguaje que utilizamos en nuestros procesos de comunicación. Si se considera la siguiente tabla, posibles expresiones lingüísticas metafóricas para el primer ejemplo serían: "Necesito administrar muy bien mi tiempo", "he desperdiciado mucho tiempo en esto", "No tengo tiempo"... Ahora bien, en lo concerniente a la segunda construcción, nacen expresiones como: "Destruí tus argumentos"...
+De acuerdo con lo anterior, las implicaciones del reconocimiento o de la construcción de una metáfora se sitúan en la comprensión de los dominios que la estructuran.
 
 | Metáfora                    | Dominio meta | Dominio fuente |
 |-----------------------------|--------------|----------------|
