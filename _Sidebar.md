@@ -1,5 +1,5 @@
 <details>
-  <summary>  [[metáforas conceptuales]]</summary>
+  <summary>  [[Metáforas conceptuales]]</summary>
 
   > [[A sus pies es a su disposición]]
 </details>
