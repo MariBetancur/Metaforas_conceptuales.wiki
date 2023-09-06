@@ -1,0 +1,2 @@
+[Metáforas](https://github.com/MariBetancur/Metaforas_conceptuales/wiki/Met%C3%A1foras)
+[Metáforas conceptuales](https://github.com/MariBetancur/Metaforas_conceptuales/wiki/Met%C3%A1foras-conceptuales)
