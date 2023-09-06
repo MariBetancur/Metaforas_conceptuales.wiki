@@ -1,4 +1,4 @@
 <details>
-  <summary>  [[Metáforas]]</summary>
+  <summary>  [[metáforas conceptuales]]</summary>
 
 </details>
