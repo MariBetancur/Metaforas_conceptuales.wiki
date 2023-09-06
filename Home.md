@@ -1,4 +1,4 @@
-### Welcome to the Metaforas_conceptuales wiki!
+### Metaforas_conceptuales wiki!
 1. jjij
 1.  
 | Syntax      | Description |
