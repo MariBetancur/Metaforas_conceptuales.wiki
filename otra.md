@@ -1,1 +1,7 @@
-[drtr](https://github.com/MariBetancur/Metaforas_conceptuales/wiki#welcome-to-the-metaforas_conceptuales-wiki)
+```mermaid
+graph LR
+A[Square Rect] -- Link text --> B((Circle))
+A --> C(Round Rect)
+B --> D{Rhombus}
+C --> D
+```
