@@ -1,0 +1,15 @@
+[Metáfora:](https://github.com/MariBetancur/Metaforas_conceptuales/wiki/Met%C3%A1foras-conceptuales) La cabeza es un libro
+
+**Origen:** Corpus DICEELE
+
+|                                 Dominio fuente                                 |                                   Dominio meta                                   |
+|--------------------------------------------------------------------------------|----------------------------------------------------------------------------------|
+|[Un libro](https://github.com/MariBetancur/Metaforas_conceptuales/wiki/Un-libro)|[La cabeza](https://github.com/MariBetancur/Metaforas_conceptuales/wiki/La-cabeza)|
+
+**Metáforas relacionadas:**
+
+**Expresiones lingüísticas metafóricas:** [](https://github.com/MariBetancur/Metaforas_conceptuales/wiki/)
+
+**Correspondencias ontológicas:** 
+
+**Correspondencias epistémicas:** 

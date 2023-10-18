@@ -1,0 +1,18 @@
+[Dominio:](https://github.com/MariBetancur/Metaforas_conceptuales/wiki/Dominio) Una corona
+
+## Dominios relacionados
+
+|Dominio actual|Dominio relacionado|Tipo de relación|
+|--------------|-------------------|----------------|
+|  Una corona  |                   |                |
+
+## Metáforas que usan este dominio
+
+|                                                      Como dominio fuente                                                     |
+|------------------------------------------------------------------------------------------------------------------------------|
+|[Una corona es un reconocimiento](https://github.com/MariBetancur/Metaforas_conceptuales/wiki/Una-corona-es-un-reconocimiento)|
+
+|Como dominio meta|
+|-----------------|
+|                 |
+
