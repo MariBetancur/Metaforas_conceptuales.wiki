@@ -1,1 +1,1 @@
-[Dominio](/Dominio)
+[Dominio](Dominio)
